@@ -6,12 +6,6 @@
 # theCourseForum2
 Development Team Wiki
 
-### Table of Contents
-* [How To Contribute]
-* [Setup]
-* [Common Issues & Fixes]
-* [Site Update Guides]
-
 ### About
 theCourseForum was created by students for students. We gather freely available information to help students evaluate their course options at the University. Students in turn then review courses in their own words for others to help others.
 
