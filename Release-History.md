@@ -1,4 +1,4 @@
-# 1.2
+# Version 1.2
 ### Site updates
 - Added edit/delete review functionality
 - Added messages with feedback upon editing/deleting review
@@ -13,6 +13,6 @@
 - This cool new wiki!
 
 
-# 1.0.0-1.1.3
+# Versions 1.0.0-1.1.3
 
 lol
