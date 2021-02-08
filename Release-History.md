@@ -1,4 +1,4 @@
-# Patch 1.2
+# 1.2
 ### Site updates
 - Added edit/delete review functionality
 - Added messages with feedback upon editing/deleting review
@@ -13,6 +13,6 @@
 - This cool new wiki!
 
 
-# Patches 1.0.0-1.1.3
+# 1.0.0-1.1.3
 
 lol
