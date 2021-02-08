@@ -1,4 +1,4 @@
-# Patch 1.1.4
+# Patch 1.2
 ### Site updates
 - Added edit/delete review functionality
 - Added messages with feedback upon editing/deleting review
