@@ -48,7 +48,7 @@ Here's a general run-down of how we review PRs (or how to review PRs yourself!)
     - Remove unused functions and commented-out code
 - Unit/integration tests as needed
 - Performance - does it slow down the site?
-    - Can check (http://localhost:8000/silk/) to compare performance before and after
+    - Can check django-silk at http://localhost:8000/silk/ to compare performance before and after
 
 
 ### Resources
