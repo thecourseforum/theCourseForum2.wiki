@@ -20,8 +20,9 @@
     ```
     **NOTE**: `[DB_NAME]` should be replaced with the latest DB file (e.g. `launch.sql`)
 7. Go to http://localhost:8000 in your browser and make sure everything works!
+    - Note: You may have to rebuild your Docker images with `docker-compose down` then `docker-compose up --build`.
 
-### Windows setup (recommended)
+### Windows Setup
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Find your Windows version by looking for `System Information` in your settings.
     - If you're using Windows 10 Pro, Enterprise, or Education, then follow [these instructions](https://docs.docker.com/docker-for-windows/install/) to install Docker Desktop, which comes with Docker and Docker Compose. A free copy of Windows 10 Education is available from UVA.
