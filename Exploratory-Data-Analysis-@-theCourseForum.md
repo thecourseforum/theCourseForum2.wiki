@@ -15,3 +15,10 @@ If you need to interact with the PostgreSQL database directly, you can also do t
 1. Make sure theCourseForum is running locally and is accessible at `localhost:8000`.
 2. In a terminal, enter `docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db`.
 3. Let's look at the SQL tables in our database? Try running `\dt` and see what happens.
+
+#### Dumping the database as CSV
+You might want to explore the data in another environment, like a standalone notebook or on Colaboratory. Data scientists in these environments tend to be most familiar with CSV files. You can generate a dump of your local database as a CSV file using the following command:
+```
+docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_review TO STDOUT CSV HEADER" > dump.csv
+```
+(This command generates a dump for the table `tcf_website_review`, which contains information about all the `Review` instances. You can get information for other models by changing the table name to something else.)
