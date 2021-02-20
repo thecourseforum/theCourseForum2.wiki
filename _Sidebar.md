@@ -13,10 +13,11 @@
 
 ## Data
 
+- [DB Schema](https://github.com/thecourseforum/theCourseForum2/wiki/DB-Schema)
+
 - [Lou's List Script](https://github.com/thecourseforum/theCourseForum2/wiki/Lou's-List-Sync)
 
 - [Requesting Grades Data](https://github.com/thecourseforum/theCourseForum2/wiki/Requesting-Grades-Data)
 
 - [Exploratory Data Analysis](https://github.com/thecourseforum/theCourseForum2/wiki/Exploratory-Data-Analysis-@-theCourseForum)
 
-- [DB Schema](https://github.com/thecourseforum/theCourseForum2/wiki/DB-Schema)
