@@ -5,7 +5,7 @@ This page is a **work in progress,** started at the Feb '21 code jam to provide 
 One of the most direct ways to interact with the data is through the Django shell. The Django shell can let you evaluate queries using a regular Python prompt. It's running on your machine, but the environment is identical to that in production.
 
 1. Make sure theCourseForum is running locally and is accessible at `localhost:8000`.
-2. In a terminal, enter `docker exec -it tcf_website python manage.py shell`.
+2. In a terminal, enter `docker exec -it tcf_django python manage.py shell`.
 3. In the shell, enter `from tcf_website.models import *`. This imports all of the Django ORM models used in our database.
 4. Start running queries! To whet your appetite, try `Instructor.objects.get(first_name = "Louis", last_name = "Bloomfield").average_rating()`. You should see the average rating for Lou Bloomfield.
 
