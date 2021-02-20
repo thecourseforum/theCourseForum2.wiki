@@ -1,3 +1,0 @@
-## Collaboration
-
-### Code Review Guidelines
