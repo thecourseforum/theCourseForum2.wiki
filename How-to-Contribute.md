@@ -37,6 +37,8 @@ If you are part of theCourseForum engineering team, follow the instructions belo
 Here's a general run-down of how we review PRs (or how to review PRs yourself!)
 
 ### Things we look for:
+- Passes all checks (pylint, eslint, django test suite)
+    - This is basic - don't give a code review until the build is green
 - The design philosopies detailed above
 - Addresses all elements of issue
     - Pull branch and test locally for correctness and edge cases
@@ -45,13 +47,12 @@ Here's a general run-down of how we review PRs (or how to review PRs yourself!)
 - No dead code
     - Remove unused functions and commented-out code
 - Unit/integration tests as needed
-- Passes all checks (pylint, eslint, django test suite)
+- Performance - does it slow down the site?
+    - Can check (http://localhost:8000/silk/) to compare performance before and after
+
 
 ### Resources
 - [How to create a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
-
 - **Nontechnical guide to code reviews:**
-
   1. [Getting a code review](https://mtlynch.io/code-review-love/)
-
   2. Giving code reviews ([Part 1](https://mtlynch.io/human-code-reviews-1/), [Part 2](https://mtlynch.io/human-code-reviews-2/))
