@@ -1,4 +1,4 @@
-This was drawn a long time ago (pre-Covid) so pretty much everyone involved in its creation is no longer around. Except @j-alicia-long, so go ask her questions while we still can!
+This was drawn a long time ago (pre-Covid) so pretty much everyone involved in its creation is no longer around. Except [@j-alicia-long](https://github.com/j-alicia-long), so go ask her questions while we still can!
 
 Also not guaranteed to be up-to-date.
 
