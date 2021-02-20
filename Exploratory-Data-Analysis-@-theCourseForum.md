@@ -19,6 +19,7 @@ If you need to interact with the PostgreSQL database directly, you can also do t
 #### Dumping the database as CSV
 You might want to explore the data in another environment, like a standalone notebook or on Colaboratory. Data scientists in these environments tend to be most familiar with CSV files. You can generate a dump of your local database as a CSV file using the following command:
 ```
-docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_review TO STDOUT CSV HEADER" > dump.csv
+docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_review TO STDOUT CSV HEADER" > reviews.csv
+docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_course TO STDOUT CSV HEADER" > courses.csv
 ```
 (This command generates a dump for the table `tcf_website_review`, which contains information about all the `Review` instances. You can get information for other models by changing the table name to something else.)
