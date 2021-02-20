@@ -1,5 +1,7 @@
 This page is a **work in progress,** started at the Feb '21 code jam to provide some basic tools for conducting exploratory data analysis on our reviews. If you have any questions, reach out to [@joek13](https://github.com/joek13) or [@KartikChugh](https://github.com/KartikChugh).
 
+**Note!** Remember, the data you explore using these methods is only as recent as the data on your machine. If you need up-to-date data, make sure you have a fresh dump from our production database on your local machine.
+
 ### Interacting with the data
 #### Opening a Django shell
 One of the most direct ways to interact with the data is through the Django shell. The Django shell can let you evaluate queries using a regular Python prompt. It's running on your machine, but the environment is identical to that in production.
