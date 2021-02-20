@@ -1,0 +1,17 @@
+This page is a **work in progress,** started at the Feb '21 code jam to provide some basic tools for conducting exploratory data analysis on our reviews. If you have any questions, reach out to [@joek13](https://github.com/joek13) or [@KartikChugh](https://github.com/KartikChugh).
+
+### Interacting with the data
+#### Opening a Django shell
+One of the most direct ways to interact with the data is through the Django shell. The Django shell can let you evaluate queries using a regular Python prompt. It's running on your machine, but the environment is identical to that in production.
+
+1. Make sure theCourseForum is running locally and is accessible at `localhost:8000`.
+2. In a terminal, enter `docker exec -it tcf_website python manage.py shell`.
+3. In the shell, enter `from tcf_website.models import *`. This imports all of the Django ORM models used in our database.
+4. Start running queries! To whet your appetite, try `Instructor.objects.get(first_name = "Louis", last_name = "Bloomfield").average_rating()`. You should see the average rating for Lou Bloomfield.
+
+#### Opening a `psql` shell
+If you need to interact with the PostgreSQL database directly, you can also do this! In general, the Django ORM acts as an abstraction over SQL, so you'll never have to worry about the database. But sometimes, looking behind the curtain can be valuable. To connect to the running Postgres server in your docker container:
+
+1. Make sure theCourseForum is running locally and is accessible at `localhost:8000`.
+2. In a terminal, enter `docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db`.
+3. Let's look at the SQL tables in our database? Try running `\dt` and see what happens.
