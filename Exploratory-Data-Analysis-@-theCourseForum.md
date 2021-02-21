@@ -26,4 +26,4 @@ docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "CO
 ```
 (This command generates a dump for the table `tcf_website_review`, which contains information about all the `Review` instances. You can get information for other models by changing the table name to something else.)
 
-Once you have your `.csv` files dumped, try loading them into the [tCF Data Playground](https://colab.research.google.com/gist/joek13/f4008c46358ae5a8ce8ce415738ffa71/tcf-data-playground.ipynb?authuser=1#scrollTo=SdU-MhClka3q) and exploring your data!
+Once you have your `.csv` files dumped, try loading them into the [tCF Data Playground](https://colab.research.google.com/gist/joek13/f4008c46358ae5a8ce8ce415738ffa71/tcf-data-playground.ipynb?authuser=1#scrollTo=SdU-MhClka3q) and exploring your data! (Use `File > Save a copy in Drive` so you can input your own database dumps.)
