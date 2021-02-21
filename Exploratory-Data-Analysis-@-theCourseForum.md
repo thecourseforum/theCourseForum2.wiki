@@ -23,7 +23,9 @@ You might want to explore the data in another environment, like a standalone not
 ```
 docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_review TO STDOUT CSV HEADER" > reviews.csv
 docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_course TO STDOUT CSV HEADER" > courses.csv
+docker exec -it tcf_db  psql -h localhost -p 5432 -U tcf_django -d tcf_db -c "COPY tcf_website_coursegrade TO STDOUT CSV HEADER" > grades.csv
+
 ```
-(This command generates a dump for the table `tcf_website_review`, which contains information about all the `Review` instances. You can get information for other models by changing the table name to something else.)
+(The first command generates a dump for the table `tcf_website_review`, which contains information about all the `Review` instances. You can get information for other models by changing the table name to something else.)
 
 Once you have your `.csv` files dumped, try loading them into the [tCF Data Playground](https://colab.research.google.com/drive/1bOE0roDsOXGsglKBpcCNYvfANEfbdKk5?usp=sharing) and exploring your data! (Use `File > Save a copy in Drive` so you can input your own database dumps.)
