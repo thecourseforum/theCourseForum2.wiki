@@ -12,7 +12,7 @@ If the 'Browse Courses' page isn't loading, try the following:
     - Linux: `sudo service postgresql restart`
 2. There may be a Django migration issue. See the section below this for details.
 3. If all else fails, reset the development database by dropping the table and re-running the Setup instructions.
-    First run `sudo docker exec -i tcf_db psql -U tcf_django tcf_db` which will put you into the Postgres terminal (no message will be given)
+    First run `sudo docker exec -it tcf_db psql -U tcf_django tcf_db` which will put you into the Postgres terminal (no message will be given)
     ```
     SELECT pg_terminate_backend(pg_stat_activity.pid)
     FROM pg_stat_activity
