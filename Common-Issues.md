@@ -4,15 +4,20 @@
 If the 'Browse Courses' page isn't loading, try the following:
 1. Check to see if postgres is running
     ```
-    docker-compose exec db bash            # Exec into db container
+    docker-compose exec db bash             # Exec into db container
     ps auxwww | grep postgres               # Check postgres processes
     ```
     If it outputs only one line, postgres is not running. 
     - MacOS: Restart it with Homebrew: `brew services start postgresql`
     - Linux: `sudo service postgresql restart`
+    Exit the container with Ctrl-D.
 2. There may be a Django migration issue. See the section below this for details.
 3. If all else fails, reset the development database by dropping the table and re-running the Setup instructions.
-    First run `sudo docker exec -it tcf_db psql -U tcf_django tcf_db` which will put you into the Postgres terminal (no message will be given)
+    First run 
+    ```
+    sudo docker exec -it tcf_db psql -U tcf_django tcf_db
+    ```
+    which will put you into the Postgres terminal (no message will be given)
     ```
     SELECT pg_terminate_backend(pg_stat_activity.pid)
     FROM pg_stat_activity
@@ -25,11 +30,13 @@ If the 'Browse Courses' page isn't loading, try the following:
     sudo docker exec -i tcf_db dropdb -U tcf_django tcf_db
     sudo docker exec -i tcf_db createdb -U tcf_django tcf_db
     ```
+    You will need to re-run the database setup instructions again. See the [Setup page](https://github.com/thecourseforum/theCourseForum2/wiki/Setup) for more details.
 
-### Django Migration Conflicts
+### Django Migration Issues
 After we removed the migrations folder from the `.gitignore` file, you may experience migration issues when you merge different branches where the models (database tables/columns) have been modified. Try the following to resolve the issue:
 
-#### Local Development:
+#### Local Development
+Note: Do NOT do this on production (dev/master)
 1. Delete everything in tcf_website/migrations EXCEPT for `__init__.py`.
     - If you accidentally delete this file, recreate an empty file with the same name. Migrations will not update without this file.
 2. Delete everything in your `__pycache__` directories
@@ -39,21 +46,8 @@ docker-compose exec web bash
 python3 manage.py makemigrations
 python3 manage.py migrate
 ```
-4. If all else fails, reset the development database by dropping the table and re-running the Database Setup instructions.
+4. If all else fails, there may be a database issue. See the section above for more details. 
 
-    First run `sudo docker exec -i tcf_db psql -U tcf_django tcf_db` which will put you into the Postgres terminal (no message will be given)
-    ```
-    SELECT pg_terminate_backend(pg_stat_activity.pid)
-    FROM pg_stat_activity
-    WHERE pg_stat_activity.datname = 'tcf_db'
-    AND pid <> pg_backend_pid();
-    ```
-    Exit the terminal with Ctrl-C or Ctrl-D
-    Then run the following commands to drop and recreate the database
-    ```
-    sudo docker exec -i tcf_db dropdb -U tcf_django tcf_db
-    sudo docker exec -i tcf_db createdb -U tcf_django tcf_db
-    ```
 
 ### `Bad Request (400)` everywhere on dev/prod
 If this doesn't happen locally but happens on all pages, this is likely because `ALLOWED_HOSTS` is not set properly in the settings module.
