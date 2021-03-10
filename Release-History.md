@@ -1,4 +1,4 @@
-# Version 1.2.1
+# Version 1.3
 ### Site updates
 - Can now sort ascending and descending on subdepartment page when browsing
 - Fixed TOS not properly linking to privacy policy
