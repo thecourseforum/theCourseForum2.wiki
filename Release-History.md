@@ -1,3 +1,20 @@
+# Version 1.2.1
+### Site updates
+- Can now sort ascending and descending on subdepartment page when browsing
+- Fixed TOS not properly linking to privacy policy
+- Added banner to our GoFundMe on browse page
+- Extra form validation for graduation year
+- Added AdSense script (actual ads yet to be set up)
+- Added social media links to sidebar
+
+
+### Dev-related updates
+- Fixed various minor bugs with GAE deploy
+- Optimizations to `precommit` and the instructor page view
+- Added D&M members to site
+- Deploys now send notifications to `#builds` in the Discord server
+- Removed django-silk from deploys (have yet to drop data tables, but they won't accrue more unnecessary data)
+
 # Version 1.2
 ### Site updates
 - Added edit/delete review functionality
