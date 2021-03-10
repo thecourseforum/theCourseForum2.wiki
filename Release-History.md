@@ -7,6 +7,7 @@
 - Added AdSense script (actual ads yet to be set up)
 - Added social media links to sidebar
 - Review collapser
+- Various bugfixes
 
 
 ### Dev-related updates
