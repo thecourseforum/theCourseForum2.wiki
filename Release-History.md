@@ -9,6 +9,7 @@
 - Review collapser
 - Various bugfixes
 - Prettier placeholder on a course page when it's not being taught this semester
+- Prevent users from submitting duplicate reviews
 
 
 ### Dev-related updates
