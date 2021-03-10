@@ -6,6 +6,7 @@
 - Extra form validation for graduation year
 - Added AdSense script (actual ads yet to be set up)
 - Added social media links to sidebar
+- Review collapser
 
 
 ### Dev-related updates
