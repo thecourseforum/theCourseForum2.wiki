@@ -8,6 +8,7 @@
 - Added social media links to sidebar
 - Review collapser
 - Various bugfixes
+- Prettier placeholder on a course page when it's not being taught this semester
 
 
 ### Dev-related updates
