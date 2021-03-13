@@ -1,3 +1,11 @@
+# Next Update
+### Site updates
+
+### Bugs fixed
+
+### Dev-related updates
+- Changed `precommit.sh`
+
 # Version 1.3 (3/10/2021)
 ### Site updates
 - Added banner to our GoFundMe on browse page
@@ -8,7 +16,7 @@
 - Placeholder box on a course page when it's not being taught this semester
 - Word count progress bar on review create/update page
 
-Bugs fixed
+### Bugs fixed
 - Fixed TOS not properly linking to Privacy Policy
 - Extra form validation for graduation year
 - Prevent users from submitting duplicate reviews
