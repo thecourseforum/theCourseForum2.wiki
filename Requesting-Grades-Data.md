@@ -6,3 +6,6 @@ The Freedom of Information Act allows us to request records from UVA, which is h
 - I am a member of theCourseForum, a student-run team and registered CIO that maintains the top course review site at UVA. I am requesting the grades for all classes at UVA for `(semester here)`. We use these grades to provide a free online outlet for students to get the best information on their classes as they navigate course registration. Let me know if there is anything I need to do to facilitate this process.
 4. Select "Electronic via Records Center" as preferred method and "Status as FOIA requester" to UVA Student
 5. You should receive an email in a few days, or you can check status under "View My Requests"
+
+One note: the data will come with the following redactions:
+![image](https://user-images.githubusercontent.com/55100084/111021403-f777f180-8399-11eb-85cd-d1bbab710438.png)
