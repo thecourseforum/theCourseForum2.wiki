@@ -35,7 +35,7 @@ If you are part of theCourseForum engineering team, follow the instructions belo
 Here's a general run-down of how we review PRs (or how to review PRs yourself!)
 
 ### Things we look for:
-- Passes all checks (pylint, eslint, django test suite)
+- Passes all checks (Pylint, ESLint, Django tests)
     - This is basic - don't give a code review until the build is green
 - The design philosopies detailed above
 - Addresses all elements of issue
