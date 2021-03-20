@@ -1,10 +1,15 @@
 # Next Update
 ### Site updates
+- Add banner ad to central browse page
 
 ### Bugs fixed
+- Several `precommit.sh` bugfixes
+- GitHub Actions now stops on error (before it'd run anyways and say no issues)
+- Fixed bug where edit review wouldn't update hours
 
 ### Dev-related updates
-- Changed `precommit.sh`
+- Removed `chart.js` from `package.json`
+- Upgraded Python to 3.9.2 
 
 # Version 1.3 (3/10/2021)
 ### Site updates
