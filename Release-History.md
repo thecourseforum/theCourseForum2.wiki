@@ -10,6 +10,7 @@
 ### Dev-related updates
 - Removed `chart.js` from `package.json`
 - Upgraded Python to 3.9.2 
+- Added a *lot* of tests
 
 # Version 1.3 (3/10/2021)
 ### Site updates
