@@ -1,4 +1,11 @@
-# Next Update
+# Next Version
+### Site updates
+### Bugs fixed
+### Dev-related updates
+
+
+
+# Version 1.3.1 (3/21/21)
 ### Site updates
 - Add banner ad to central browse page
 
@@ -12,7 +19,7 @@
 - Upgraded Python to 3.9.2 
 - Added a *lot* of tests
 
-# Version 1.3 (3/10/2021)
+# Version 1.3 (3/10/21)
 ### Site updates
 - Added banner to our GoFundMe on browse page
 - Added AdSense script (actual ads yet to be set up)
