@@ -1,5 +1,6 @@
 # Next Version
 ### Site updates
+- Show number of reviews and comments (as separate numbers)
 ### Bugs fixed
 ### Dev-related updates
 
