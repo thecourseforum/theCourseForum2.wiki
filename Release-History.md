@@ -9,6 +9,7 @@
 # Version 1.3.1 (3/21/21)
 ### Site updates
 - Add banner ad to central browse page
+- Display total number of ratings a given course has (with a specific instructor) in the review card
 
 ### Bugs fixed
 - Several `precommit.sh` bugfixes
