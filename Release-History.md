@@ -3,7 +3,7 @@
 - Show number of reviews and comments (as separate numbers)
 ### Bugs fixed
 ### Dev-related updates
-
+- Include commit message in Discord notifications
 
 
 # Version 1.3.1 (3/21/21)
