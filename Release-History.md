@@ -4,6 +4,7 @@
 ### Bugs fixed
 ### Dev-related updates
 - Include commit message in Discord notifications
+- Temporarily limited the range of allowed versions for `pylint` in `requirements.txt`
 
 
 # Version 1.3.1 (3/21/21)
