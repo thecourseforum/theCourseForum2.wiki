@@ -1,11 +1,20 @@
 # Next Version
 ### Site updates
-- Show number of reviews and comments (as separate numbers)
+- 
 ### Bugs fixed
 ### Dev-related updates
 - Include commit message in Discord notifications
 - Temporarily limited the range of allowed versions for `pylint` in `requirements.txt`
 
+# Version 1.3.2 (4/13/21)
+### Site updates
+- Reordered emojis on reviews
+- Adjusted FAQ
+- Show number of reviews and comments (as separate numbers)
+- Changed reviews to show upvotes/downvotes separately
+- Something with ads?
+
+### Bugs fixed
 
 # Version 1.3.1 (3/21/21)
 ### Site updates
