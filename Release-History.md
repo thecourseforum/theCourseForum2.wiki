@@ -1,6 +1,7 @@
-# Next Version
+# Version 1.3.2 (5/7/21)
 ### Site updates
-- 
+- Course dropdown
+- (Main reason why this update exists) Added review drive banner
 ### Bugs fixed
 ### Dev-related updates
 - Include commit message in Discord notifications
