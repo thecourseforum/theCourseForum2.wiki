@@ -1,4 +1,10 @@
-# Version 1.3.2 (5/7/21)
+# Version 1.3.4 (5/15/21)
+### Site updates
+- Changed the encouraged word count from 300 to 150
+### Bugs fixed
+- Show line breaks in reviews
+
+# Version 1.3.3 (5/7/21)
 ### Site updates
 - Course dropdown
 - (Main reason why this update exists) Added review drive banner
