@@ -4,7 +4,7 @@ This should be done regularly just to have a backup in case something goes terri
 pg_dump -h ${HOST} -p ${PORT} -U tcf_django tcf_db > ${FILE_NAME}
 ```
 
-`HOST` and `PORT` you can find in our secrets document, or by logging into our DigitalOcean account directly. `FILE_NAME` can be whatever you want; typical format is just the date e.g. `sept25.sql`.
+`HOST` and `PORT` you can find in our secrets document, or by logging into our DigitalOcean account directly. `FILE_NAME` can be whatever you want; typical format is just the date e.g. `sept25.sql`. You'll also be prompted to input a password for the `tcf_django` user, which you can also find in the same places as the other secrets.
 
 Also note: as of September 25, we still have unnecessary silk logging records in our prod DB from March when we forgot to turn off logging in prod. Should revisit that eventually<sup>*TM*</sup> but it probably doesn't matter too much for now. The dumps will also have a lot of irrelevant session information, but I don't think that's much of an issue.
 
