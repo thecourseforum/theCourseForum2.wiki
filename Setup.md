@@ -9,9 +9,9 @@
         git clone https://github.com/thecourseforum/theCourseForum2.git
         cd theCourseForum2
     ```
-3. Download the [project secret keys](https://drive.google.com/file/d/1vwPpugcniPo-gq3J8RQzluJdSHkzIfad/view?usp=sharing). Make sure it is named `.env`, and put it in the project base directory `theCourseForum2/`
+3. Download a copy of the [project secret keys](https://github.com/thecourseforum/tCF-Secrets/blob/master/.env) and put it in the project base directory `theCourseForum2/`
 4. In the `theCourseForum2/` directory, run `docker-compose up` to start your Docker containers (tCF Django app and database)
-5. Download a copy of the database from [Google Drive](https://drive.google.com/file/d/1S9GNFydvw6ZZW0AGHy6zyTLl-pvyIT8Q/view?usp=sharing)
+5. Download the most recent dump of our database from [Google Drive](https://drive.google.com/drive/u/1/folders/1a7OkHkepOBWKiDou8nEhpAG41IzLi7mh)
     - put this into the base `theCourseForum2/` directory
 6. Once the Django server is done loading (i.e. when you see `tcf_django | Watching for file changes with StatReloader`), open a second terminal, cd into `theCourseForum2/`, and run the following two lines of script to set up your database, one at a time:
     ```
