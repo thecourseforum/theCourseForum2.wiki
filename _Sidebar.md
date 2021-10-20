@@ -21,5 +21,5 @@
 
 - [Exploratory Data Analysis](https://github.com/thecourseforum/theCourseForum2/wiki/Exploratory-Data-Analysis-@-theCourseForum)
 
-- [Accessing Data in Prod](https://github.com/thecourseforum/theCourseForum2/wiki/Accessing-Data-in-Prod)
+- [Accessing Data in Prod](https://github.com/thecourseforum/theCourseForum2/wiki/Accessing-Prod-Data)
 
