@@ -1,5 +1,4 @@
-## Setup
-### MacOS and Linux Setup
+## MacOS and Linux Setup
 1. Install git, docker, and docker-compose
     - https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
     - https://docs.docker.com/install/
@@ -22,7 +21,7 @@
 7. Go to http://localhost:8000 in your browser and make sure everything works!
     - Note: You may have to rebuild your Docker images with `docker-compose down` then `docker-compose up --build`.
 8. Enter the command `git config --local core.hooksPath .githooks/` at the repo root. This will set up pre-commit checks (autoformatting, linting, tests) that will only allow you to commit changes that pass our CI checks.
-### Windows Setup
+## Windows Setup
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Find your Windows version by looking for `System Information` in your settings.
     - If you're using Windows 10 Pro, Enterprise, or Education, then follow [these instructions](https://docs.docker.com/docker-for-windows/install/) to install Docker Desktop, which comes with Docker and Docker Compose. A free copy of Windows 10 Education is available from UVA.
