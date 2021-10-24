@@ -17,7 +17,7 @@
     docker exec -i tcf_db psql tcf_db -U tcf_django -c "DROP SCHEMA public CASCADE; CREATE SCHEMA public;"
     docker exec -i tcf_db psql tcf_db -U tcf_django < [DB_NAME]
     ```
-    **NOTE**: `[DB_NAME]` should be replaced with the latest DB file (e.g. `launch.sql`)
+    **NOTE**: **`[DB_NAME]` should be replaced with the latest DB file (e.g. `launch.sql`)**
 7. Go to http://localhost:8000 in your browser and make sure everything works!
     - Note: You may have to rebuild your Docker images with `docker-compose down` then `docker-compose up --build`.
 8. Enter the command `git config --local core.hooksPath .githooks/` at the repo root. This will set up pre-commit checks (autoformatting, linting, tests) that will only allow you to commit changes that pass our CI checks.
