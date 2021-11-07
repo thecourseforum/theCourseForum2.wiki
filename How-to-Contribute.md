@@ -22,6 +22,7 @@ If you are part of theCourseForum engineering team, follow the instructions belo
 4. Lint and test locally before commit:
     - `./precommit.sh`
     - Fix any problems indicated by tests or linting (Pylint, ESLint)
+    - NOTE: if you have the precommit Git hook set up (step 8 of setup instructions), you don't need to manually run this, as it will be automatically done for you.
 4. Stage your changes with `git add .`
 5. Commit with `git commit -m "Add X feature."`
 6. Push! `git push`
