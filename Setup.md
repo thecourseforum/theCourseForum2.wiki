@@ -19,7 +19,7 @@
     ```
     **NOTE**: **`[DB_NAME]` should be replaced with the latest DB file (e.g. `launch.sql`)**
 7. Go to http://localhost:8000 in your browser and make sure everything works!
-    - Note: You may have to rebuild your Docker images with `docker-compose down` then `docker-compose up --build`.
+    - Note: You may have to rebuild your Docker images with `docker-compose down` then `docker-compose up`.
 8. Enter the command `git config --local core.hooksPath .githooks/` at the repo root. This will set up pre-commit checks (autoformatting, linting, tests) that will only allow you to commit changes that pass our CI checks.
 ## Windows Setup
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
