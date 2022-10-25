@@ -9,3 +9,6 @@ The Freedom of Information Act allows us to request records from UVA, which is h
 
 One note: the data will come with the following redactions:
 ![image](https://user-images.githubusercontent.com/55100084/111021403-f777f180-8399-11eb-85cd-d1bbab710438.png)
+
+## Splitting Data
+If you request multiple semesters' worth of data in a single request, you can use `tcf_website/management/commands/grade_data/split_data.py` to divide it into individual `.csv` files. The script uses hardcoded files, but it should be pretty straightforward to adapt it to your needs.
