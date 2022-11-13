@@ -25,3 +25,5 @@
 
 - [Accessing Data in Prod](https://github.com/thecourseforum/theCourseForum2/wiki/Accessing-Prod-Data)
 
+- [New Semester Data](https://github.com/thecourseforum/theCourseForum2/wiki/Semester-Data-Overhaul-Investigating)
+
