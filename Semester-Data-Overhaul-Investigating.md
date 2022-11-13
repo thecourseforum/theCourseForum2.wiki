@@ -2,9 +2,12 @@ SIS maintains an internal API that it uses whenever you try to look at courses. 
 
 ![image](https://user-images.githubusercontent.com/55100084/201541326-6aa6f052-da14-4cde-87b3-65f78c948994.png)
 
+
 When this page is loaded, SIS makes this query: 
+
 ```
-https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_COURSE_CATALOG.FieldFormula.IScript_SubjectCourses?institution=UVA01&x_acad_career=UGRD&subject=CS```
+https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_COURSE_CATALOG.FieldFormula.IScript_SubjectCourses?institution=UVA01&x_acad_career=UGRD&subject=CS
+```
 
 The important thing to note is that you can simply change `subject=CS` to whatever other department (e.g. `subject=MATH`) to get a list of JSON data for all classes in that (sub)department. It seems like you might need to change `x_acad_career` to something in order to get graduate-level classes, but that's a later problem.
 
