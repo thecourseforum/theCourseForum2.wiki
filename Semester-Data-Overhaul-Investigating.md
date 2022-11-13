@@ -13,6 +13,7 @@ Anyways, clicking on a course dropdown will do this:
 
 This will make this request:
 ```
-https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_COURSE_CATALOG.FieldFormula.IScript_CatalogCourseDetails?institution=UVA01&course_id=006852&effdt=2020-05-01&x_acad_career=UGRD&crse_offer_nbr=1&use_catalog_print=Y```
+https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_COURSE_CATALOG.FieldFormula.IScript_CatalogCourseDetails?institution=UVA01&course_id=006852&effdt=2020-05-01&x_acad_career=UGRD&crse_offer_nbr=1&use_catalog_print=Y
+```
 
 The important thing to note here is the `course_id` parameter in the request. This is **not** the same thing as the course ID column in our data (which probably corresponds to semester), but can be found in the JSON body for the department GET request under the key `crse_id` for each course.
