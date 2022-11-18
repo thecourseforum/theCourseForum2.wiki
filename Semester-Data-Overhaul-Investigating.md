@@ -32,3 +32,5 @@ https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_COURSE_CAT
 
 
 The important thing to note here is the `course_id` parameter in the request. This is **not** the same thing as the course ID column in our data (which probably corresponds to semester), but can be found in the JSON body for the department GET request under the key `crse_id` for each course.
+
+Another important note: the `effdt` parameter stands for ["effective date"](http://peoplesoft.wikidot.com/effective-dates-sequence-status). It seems like changing this parameter shows you the data SIS would have provided on the given date, so this parameter should be the current date in our requests, in YYYY-MM-DD format.
