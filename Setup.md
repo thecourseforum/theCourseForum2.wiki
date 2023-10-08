@@ -8,7 +8,7 @@
         git clone https://github.com/thecourseforum/theCourseForum2.git
         cd theCourseForum2
     ```
-3. Download a copy of the [project secret keys](https://github.com/thecourseforum/tCF-Secrets/blob/master/.env) and put it in the project base directory `theCourseForum2/`
+3. Download a copy of the [project secret keys](https://github.com/thecourseforum/tCF-Secrets/blob/master/.env) and put it in the project base directory `theCourseForum2/`. Make sure the file is ".env" and not anything else like ".env.txt" or "env.txt". If it is the wrong file type and you are using Mac or Linux, you can run `mv {old file name} .env` so that the name is correct. ex. `mv env.txt .env`
 4. In the `theCourseForum2/` directory, run `docker-compose up` to start your Docker containers (tCF Django app and database)
 5. Download the most recent dump of our database from [Google Drive](https://drive.google.com/drive/u/1/folders/1a7OkHkepOBWKiDou8nEhpAG41IzLi7mh)
     - put this into the base `theCourseForum2/` directory
