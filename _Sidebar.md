@@ -4,8 +4,6 @@
 ## Dev Instructions
 - [Setup](https://github.com/thecourseforum/theCourseForum2/wiki/Setup)
 
-- [Common Issues](https://github.com/thecourseforum/theCourseForum2/wiki/Common-Issues)
-
 - [Site Update Guides](https://github.com/thecourseforum/theCourseForum2/wiki/Site-Update-Guides)
 
 ## Data
