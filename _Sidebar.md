@@ -10,9 +10,6 @@
 
 - [Site Update Guides](https://github.com/thecourseforum/theCourseForum2/wiki/Site-Update-Guides)
 
-## Documentation
-- [GitHub Actions](https://github.com/thecourseforum/theCourseForum2/wiki/GitHub-Actions)
-
 ## Data
 
 - [DB Schema](https://github.com/thecourseforum/theCourseForum2/wiki/DB-Schema)
