@@ -1,6 +1,5 @@
 # [Home](https://github.com/thecourseforum/theCourseForum2/wiki)
 
-## [Release History](https://github.com/thecourseforum/theCourseForum2/wiki/Release-History)
 ## Dev Instructions
 - [Setup](https://github.com/thecourseforum/theCourseForum2/wiki/Setup)
 
