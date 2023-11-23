@@ -7,8 +7,6 @@
 
 ## Data
 
-- [DB Schema](https://github.com/thecourseforum/theCourseForum2/wiki/DB-Schema)
-
 - [Requesting Grades Data](https://github.com/thecourseforum/theCourseForum2/wiki/Requesting-Grades-Data)
 
 - [New Semester Data](https://github.com/thecourseforum/theCourseForum2/wiki/Semester-Data-Overhaul-Investigating)
