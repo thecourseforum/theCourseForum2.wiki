@@ -14,7 +14,5 @@
 
 - [Requesting Grades Data](https://github.com/thecourseforum/theCourseForum2/wiki/Requesting-Grades-Data)
 
-- [Exploratory Data Analysis](https://github.com/thecourseforum/theCourseForum2/wiki/Exploratory-Data-Analysis-@-theCourseForum)
-
 - [New Semester Data](https://github.com/thecourseforum/theCourseForum2/wiki/Semester-Data-Overhaul-Investigating)
 
