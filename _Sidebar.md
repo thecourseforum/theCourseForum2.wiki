@@ -10,8 +10,6 @@
 
 - [DB Schema](https://github.com/thecourseforum/theCourseForum2/wiki/DB-Schema)
 
-- [Lou's List Script](https://github.com/thecourseforum/theCourseForum2/wiki/Lou's-List-Sync)
-
 - [Requesting Grades Data](https://github.com/thecourseforum/theCourseForum2/wiki/Requesting-Grades-Data)
 
 - [New Semester Data](https://github.com/thecourseforum/theCourseForum2/wiki/Semester-Data-Overhaul-Investigating)
