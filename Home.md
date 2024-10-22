@@ -1,1 +1,1 @@
-See [docs/dev.md](https://github.com/thecourseforum/theCourseForum2/blob/dev/docs/dev.md) for setup instructions.
+See [doc/dev.md](https://github.com/thecourseforum/theCourseForum2/blob/dev/doc/dev.md) for setup instructions.
